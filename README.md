@@ -6,7 +6,7 @@ End-to-end **LSTM time-series forecasting project** using a **real Kaggle datase
 ## Project Roadmap
 
 Kaggle Dataset
-      ↓
+↓
 Load & Select Required Columns
       ↓
 Data Visualization
